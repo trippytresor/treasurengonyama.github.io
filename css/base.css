@@ -19,6 +19,16 @@
   color: #FF2D2D;
 }
 
+/* Galnoy Bold Display: used for the hero name only */
+@font-face {
+  font-family: 'Galnoy';
+  src: url('../assets/fonts/Galnoy-BoldDisplay.woff2') format('woff2'),
+       url('../assets/fonts/Galnoy-BoldDisplay.otf') format('opentype');
+  font-weight: 700 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --color-bg: #E8E4DE;
   --color-text: #111111;
@@ -27,6 +37,7 @@
   --color-black: #000000;
   --font-primary: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
+  --font-display: 'Galnoy', 'Outfit', sans-serif;
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 2rem;
@@ -170,11 +181,11 @@ img {
 }
 
 .hero-title {
-  font-family: var(--font-primary);
+  font-family: var(--font-display);
   font-weight: 900;
   text-transform: uppercase;
   line-height: 0.9;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   font-size: clamp(3.5rem, 12vw, 14rem);
   color: var(--color-text);
   margin-bottom: var(--spacing-sm);
