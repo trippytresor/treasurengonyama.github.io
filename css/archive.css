@@ -21,7 +21,7 @@
   --color-white: #ffffff;
   --color-black: #000000;
   --font-primary: 'Outfit', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  --font-body: 'Geist', 'Inter', system-ui, sans-serif;
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 2rem;
